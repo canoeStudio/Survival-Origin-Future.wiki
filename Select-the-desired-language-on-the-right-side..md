@@ -1,1 +1,0 @@
-Select the desired language on the right side.
